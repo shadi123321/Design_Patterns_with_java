@@ -1,4 +1,4 @@
-package weather;
+package observer;
 
 /**
  * PhoneDisplay هو أحد المراقبين (Subscribers)

@@ -1,4 +1,4 @@
-package weather;
+package observer;
 
 /**
  * واجهة Observer تمثل الجهة التي تراقب التغييرات

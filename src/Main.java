@@ -1,16 +1,7 @@
 
-import weather.*;
-import Proxy.ProxyDoor;
-import Proxy.WoodDoor;
-import chain.Account;
-import chain.Bank;
-import chain.Bitcoin;
-import chain.Paypal;
-import Proxy.Door;
-import Proxy.WoodDoor;
-import Proxy.ProxyDoor;
-import composit.Employee;
-   public class Main {
+import observer.*;
+import Strategy.*;
+public class Main {
     public static void main(String[] args) {
 
                                            //////////singleton//////////////////////
@@ -75,18 +66,26 @@ single2.printer();
            for (Employee sub : emp.getSubordinates()) {
                printEmployeeHierarchy(sub, indent + 1);
            }
-           */    WeatherStation station = new WeatherStation();
+           */
 
+        /*
+        WeatherStation station = new WeatherStation();
         Subscriber phoneDisplay = new PhoneDisplay();
         Subscriber tvDisplay = new TVDisplay();
-
         station.addSubscriber(phoneDisplay);
         station.addSubscriber(tvDisplay);
-
         station.setWeather("Sunny ☀️");
         station.setWeather("Rainy 🌧️");
         station.setWeather("Cloudy ☁️");
+         */
+        ////////////////////////////////////////////Strategy ///////////////////////////////////////////////////////////////////////
 
-    }
+        Duck red  = new RedDuck();
+        Duck black = new BlackDuck();
+        Duck gren = new GreenDuck();
+        black.fly();
+        black.setFlyBehavior(new FlyWithRocket());
+        black.fly();
+     }
 }
 

@@ -1,4 +1,4 @@
-package weather;
+package observer;
 
 /**
  * واجهة Publisher تمثل الجهة التي تملك البيانات (الناشر)

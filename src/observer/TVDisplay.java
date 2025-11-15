@@ -1,4 +1,4 @@
-package weather;
+package observer;
 
 public class TVDisplay implements Subscriber {
     private String weather;
